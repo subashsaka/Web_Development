@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <h3>Faaaaaaaaaaaaaaaaaaaaaaa</h3>
+    <div class="container">
+        <section class="card">
+            <h2 id="abc">About Us</h2>
+            <p>This is a sample webpage created to demonstrate HTML structure and styling.</p>
+        </section>
+        
+        <section class="card">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Web Design</li>
+                <li>Development</li>
+                <li>Consulting</li>
+            </ul>
+        </section>
+        <div class="card3">
+            <ol>
+                <li>Step 1: Sign Up</li>
+                <li>Step 2: Choose a Plan</li>
+                <li>Step 3: Get Started</li>
+            </ol>
+        </div>
+        <button class="btn">Get Started</button>
+    </div>
+
+<!--  ---------------------------------------------------------  -->
+<div class="counter">
+    <h4>NUMBER TRACKER</h4>
+    <h2 id="count-el">0</h2>
+    <button id="incbtn" onclick="increments()">INCREMENT</button>
+    <button id="save-btn" onclick="save()">SAVE</button>
+    <p id="save-el">Previous entries: </p>
+</div>
+<!--  ---------------------------------------------------------  -->
+
+<form>
+    <input type="text" placeholder="Name"><br><br>
+    <input type="email" placeholder="Email"><br><br>
+    <input type="password" placeholder="Password"><br><br>
+    <input type="submit" value="Submit">
+</form>
+<!--  ---------------------------------------------------------  -->
+<div class="sen">
+<select>
+    <option>India</option>
+    <option>USA</option>
+    <option>Canada</option>
+</select>
+</div>
+<!--  ---------------------------------------------------------  -->
+<div class="Ticks">
+<label>
+    <input type="checkbox"> HTML
+</label>
+
+<label>
+    <input type="checkbox"> CSS
+</label>
+
+<label>
+    <input type="checkbox"> JavaScript
+</label>
+</div>
+
+<!-- ---------------------------------------------------------------- -->
+
+<textarea rows="4" cols="30" placeholder="Enter your message"></textarea>
+
+<!--  ---------------------------------------------------------  -->  
+<div class="calc">
+    <span id="num1-el"></span>
+    <span id="num2-el"></span>
+    <br>
+    <button onclick="addition()">Add</button>
+    <button onclick="subtraction()">Subtract</button>
+    <button onclick="div()">Divide</button>
+    <button onclick="mul()">Multiply</button>
+    <br>
+    <span id="sum-el">sum: </span>
+</div>
+<!--  -------------------------------------------------------------  -->
+<footer>
+        <p>&copy; 2024 My Website</p>
+    </footer>
+    <script src="script.js"></script>
+</body>

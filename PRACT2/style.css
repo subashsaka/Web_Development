@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(100deg, #667eea 10%, #764ba2 90%);
+    min-height:vh;
+    color: #c21212;
+}
+
+header {
+    background-color: #2c3e50;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #3498db;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e74c3c;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(255, 7, 7, 0.1);
+}
+
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+li {
+    padding: 8px 0;
+    color: #555;
+}
+
+li:before {
+    content: "# ";
+    color: #27ae60;
+    font-weight:bold;
+}
+h2{
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-align: center
+}
+#incbtn{
+    background-color: #27ae60;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+#save-btn{
+    background-color: #2980b9;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: auto
+}
+
+.btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.btn:hover {
+    background-color:#c0392b;
+}
+form{
+    background-color: rgb(71, 177, 222);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 300px;
+    margin: 50px auto;
+}
+form input {
+    font-size: 18px;
+    width: 100%;
+    height: 35px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    border-style: none;
+    color: #000000;
+}
+select{
+    font-size: 18px;
+    height: 35px;
+    padding: 5px;
+    border-radius: 10px;
+    border-style: none;
+    text-align: center;
+}
+.sen{
+    text-align: center;
+}
+#save-el{
+color: white;
+font-size: 18px;
+text-align: center;
+margin-top: 20px;
+}
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+.card3{
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.counter{
+    color: #27ae60;
+    text-align: center;
+    margin: 20px 0;
+    background-color: whitesmoke;
+    width: 250px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px auto;
+    border: 4PX solid black;
+}
+.counter h2{
+    color: #27ae60;
+    font-size: 50px;
+}
+#save-el{
+    color: #27ae60;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+li:nth-child(even){
+    color: #fea659;
+}
+li:nth-child(odd){
+    color: #fc0000;
+}
+h3{
+    color: #ffffff;
+    margin: 20px;
+    text-align: center
+}
+.Ticks{
+    color: #27ae60;
+    text-align: center;
+    margin: 20px 0;
+    background-color: whitesmoke;
+    width: 250px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px auto;
+    border: 4PX solid black;
+}
+textarea{
+    font-size: 18px;
+    width: 100%;
+    height: 100px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    border-style: none;
+    color: #000000;
+}
+.calc{
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 300px;
+    margin: 50px auto;
+}
+.calc button{
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 20px auto;
+}
+.calc span{
+    color: #000000;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 10px;
+  
+}
+@media(max-width:500px) {
+    h3{
+        font-size: small;
+        color: #000000;
+    }
+    
+}
