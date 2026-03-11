@@ -12,7 +12,7 @@
         <nav>
             <a href="#">Home</a>
             <a href="#">About</a>
-            <a href="#">Contact</a>
+            <a href="#" >Contact</a>
         </nav>
     </header>
     <h3>Faaaaaaaaaaaaaaaaaaaaaaa</h3>
@@ -39,15 +39,7 @@
         </div>
         <button class="btn">Get Started</button>
     </div>
-
-<!--  ---------------------------------------------------------  -->
-<div class="counter">
-    <h4>NUMBER TRACKER</h4>
-    <h2 id="count-el">0</h2>
-    <button id="incbtn" onclick="increments()">INCREMENT</button>
-    <button id="save-btn" onclick="save()">SAVE</button>
-    <p id="save-el">Previous entries: </p>
-</div>
+    
 <!--  ---------------------------------------------------------  -->
 
 <form>
@@ -84,6 +76,15 @@
 <textarea rows="4" cols="30" placeholder="Enter your message"></textarea>
 
 <!--  ---------------------------------------------------------  -->  
+
+<div class="counter">
+    <h4>NUMBER TRACKER</h4>
+    <h2 id="count-el">0</h2>
+    <button id="incbtn" onclick="increments()">INCREMENT</button>
+    <button id="save-btn" onclick="save()">SAVE</button>
+    <p id="save-el">Previous entries: </p>
+</div>
+<!--   -----------------------------------------------------  -->
 <div class="calc">
     <span id="num1-el"></span>
     <span id="num2-el"></span>
@@ -96,6 +97,15 @@
     <span id="sum-el">sum: </span>
 </div>
 <!--  -------------------------------------------------------------  -->
+  <div class="game">
+    <h1>Blackjack</h1>
+    <p id="message-el">Want to play a round</p>
+    <p id = "cards-el">cards:</p>
+    <p id ="sumnum">sum:</p>
+    <button onclick="gamecode()">START GAME</button>
+    <button onclick="newCard()">NEW CARD</button>
+  </div>
+  <!-- -----------------------------------------------------------------  -->
 <footer>
         <p>&copy; 2024 My Website</p>
     </footer>
